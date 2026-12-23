@@ -9,6 +9,7 @@ import {
   ExternalLink,
   Github,
   GraduationCap,
+  LayoutDashboard,
   Linkedin,
   Mail,
   Rocket,
@@ -280,9 +281,26 @@ const projects = [
     github: null as string | null,
     linkedin: LINKS.linkedin,
   },
+  {
+    title: "Smart Queue Management System",
+    image: null as string | null,
+    description:
+      "A DBMS mini project developed to manage customer queues digitally, with registration, token generation, live queue status, and admin tools.",
+    features: [
+      "User Registration",
+      "Token Generation",
+      "Current Queue Status",
+      "Admin Panel",
+      "Database Management",
+    ],
+    tech: ["PHP", "MySQL", "HTML", "CSS", "XAMPP"],
+    demo: null as string | null,
+    github: null as string | null,
+    linkedin: null as string | null,
+  },
 ];
 
-const filters = ["All", "Python", "OOP", "Web Technologies"];
+const filters = ["All", "Python", "OOP", "Web Technologies", "PHP", "MySQL", "HTML", "CSS", "XAMPP"];
 
 export function Projects() {
   const [active, setActive] = useState("All");
@@ -316,14 +334,27 @@ export function Projects() {
       <div className="mt-10 grid gap-6 md:grid-cols-2">
         {visible.map((project, i) => (
           <Reveal key={project.title} delay={i * 80} className="panel overflow-hidden">
-            <img
-              src={project.image}
-              alt={`${project.title} interface preview`}
-              loading="lazy"
-              width={1024}
-              height={640}
-              className="h-48 w-full border-b border-border object-cover"
-            />
+            {project.image ? (
+              <img
+                src={project.image}
+                alt={`${project.title} interface preview`}
+                loading="lazy"
+                width={1024}
+                height={640}
+                className="h-48 w-full border-b border-border object-cover"
+              />
+            ) : (
+              <div
+                role="img"
+                aria-label={`${project.title} screenshot space`}
+                className="grid h-48 w-full place-items-center border-b border-border bg-background/60"
+              >
+                <div className="flex flex-col items-center gap-2 text-muted-foreground">
+                  <LayoutDashboard className="size-8 text-primary/70" aria-hidden="true" />
+                  <span className="font-mono text-xs">Project screenshot space</span>
+                </div>
+              </div>
+            )}
             <div className="p-6">
               <h3 className="text-lg font-semibold">{project.title}</h3>
               <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
