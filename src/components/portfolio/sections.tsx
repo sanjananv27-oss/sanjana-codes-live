@@ -416,10 +416,14 @@ export function Projects() {
 }
 
 const certifications = [
-  { title: "Cisco Networking Academy", detail: "Networking Academy certifications" },
-  { title: "Microsoft Learn", detail: "Python learning path" },
-  { title: "Python Certifications", detail: "Python programming certifications" },
-  { title: "Business English", detail: "Communication / Business English certification" },
+  {
+    title: "Database and SQL",
+    detail: "Infosys Springboard",
+  },
+  {
+    title: "Java Programming Fundamentals",
+    detail: "Infosys Springboard",
+  },
 ];
 
 export function Certifications() {
