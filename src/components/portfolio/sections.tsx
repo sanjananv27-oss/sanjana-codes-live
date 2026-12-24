@@ -448,7 +448,7 @@ export function Certifications() {
 
 export function GithubSection() {
   const stats = [
-    { label: "Projects built", value: "4" },
+    { label: "Projects built", value: "7" },
     { label: "Core language", value: "Python" },
     { label: "Technologies used", value: "6+" },
   ];
