@@ -445,7 +445,12 @@ export function Certifications() {
               <h3 className="mt-4 text-base font-semibold">{cert.title}</h3>
               <p className="mt-2 text-sm text-muted-foreground">{cert.detail}</p>
               <Button asChild size="sm" variant="outline" className="mt-4">
-  <a href={cert.certificate} target="_blank" rel="noreferrer noopener">
+                <Button asChild size="sm" variant="outline" className="mt-4">
+  <a
+    href={`https://sanjana-codes-live.lovable.app${cert.certificate}`}
+    target="_blank"
+    rel="noopener noreferrer"
+  >
     <Download className="size-4" />
     View Certificate
   </a>
