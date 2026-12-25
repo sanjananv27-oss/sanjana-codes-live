@@ -419,10 +419,12 @@ const certifications = [
   {
     title: "Database and SQL",
     detail: "Infosys Springboard",
+    certificate: "/25SUUBECS1672_Sanjana_N_Venkatesh.pdf",
   },
   {
     title: "Java Programming Fundamentals",
     detail: "Infosys Springboard",
+    certificate: "/Certificate.pdf",
   },
 ];
 
