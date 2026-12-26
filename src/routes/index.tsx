@@ -2,8 +2,10 @@ import { createFileRoute } from "@tanstack/react-router";
 import { BackToTop, FloatingHireButton, SiteNav } from "@/components/portfolio/site-nav";
 import {
   About,
+  Achievements,
   Certifications,
   Contact,
+  Education,
   GithubSection,
   Hero,
   Projects,
@@ -12,9 +14,9 @@ import {
   SiteFooter,
 } from "@/components/portfolio/sections";
 
-const title = "Sanjana N V — CSE Student & Python Developer Portfolio";
+const title = "Sanjana NV — Computer Science Student & Aspiring Software Developer";
 const description =
-  "Portfolio of Sanjana N V, Computer Science Engineering student and Python developer: projects, skills, certifications, and contact details.";
+  "Sanjana NV's portfolio featuring software projects, programming skills, education, certifications, and contact details.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -37,9 +39,11 @@ function Index() {
       <main>
         <Hero />
         <About />
+        <Education />
         <Skills />
         <Projects />
         <Certifications />
+        <Achievements />
         <GithubSection />
         <ResumeSection />
         <Contact />

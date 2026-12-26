@@ -7,9 +7,11 @@ const FIVERR_GIG = "https://www.fiverr.com/s/VrRm2vV";
 
 const links = [
   { href: "#about", label: "About" },
+  { href: "#education", label: "Education" },
   { href: "#skills", label: "Skills" },
   { href: "#projects", label: "Projects" },
   { href: "#certifications", label: "Certifications" },
+  { href: "#achievements", label: "Achievements" },
   { href: "#github", label: "GitHub" },
   { href: "#contact", label: "Contact" },
 ];
